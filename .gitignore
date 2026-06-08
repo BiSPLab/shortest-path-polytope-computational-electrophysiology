@@ -1,0 +1,17 @@
+# MATLAB output data
+*.mat
+
+# Exported documents and plots
+*.pdf
+
+# Generated plot directories
+plots*/
+
+# Literature/reference folders
+literatur/
+literature/
+litreature/
+
+# Local Codex/agent workspace metadata
+.agents/
+.codex/
